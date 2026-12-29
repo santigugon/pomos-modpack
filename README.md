@@ -27,7 +27,7 @@ Lo que el instalador reemplaza se guarda en `mods-respaldo-POMOS-<fecha>` dentro
 
 **No le des "Update" al modpack en CurseForge.** Cuando el server cambie, aquí sale un complemento nuevo.
 
-## Qué instala (versión `r-c9abc8e822e6`)
+## Qué instala (versión `r-b3478377b826`)
 
 | Mod | Versión | Archivo | De dónde |
 |---|---|---|---|
